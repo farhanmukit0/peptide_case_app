@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "PeptideCase",
+    "slug": "peptide-case-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "peptidecase",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8FAFB"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.peptidecase.app",
+      "infoPlist": {
+        "NFCReaderUsageDescription": "PeptideCase uses NFC to read your case's tag and track when it was last accessed."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F8FAFB"
+      },
+      "package": "com.peptidecase.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "react-native-nfc-manager",
+        {
+          "nfcPermission": "PeptideCase uses NFC to read your case's tag and track when it was last accessed.",
+          "selectIdentifiers": [],
+          "systemCodes": []
+        }
+      ]
+    ]
+  }
+}
